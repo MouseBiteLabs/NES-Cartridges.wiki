@@ -4,7 +4,7 @@
 [Discord Server](https://discord.gg/Y5aDvCcpbX)   
 
 # How to Program Games
-[[Preparing the ROM]]
+[[Preparing the ROM]]                                                                                                           
 [[Programming the ROM chips]]                                                                                                         
 [[Programming the CIC]]                                  
 
