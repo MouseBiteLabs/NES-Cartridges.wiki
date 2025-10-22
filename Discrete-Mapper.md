@@ -17,22 +17,22 @@ This page gives example images for the different kinds of mappers this board sup
 
 # AxROM
 
-![AxROM_FRONT](https://github.com/user-attachments/assets/75df98d6-3fae-434b-90c4-ec6152cdc484)
+![AxROM_FRONT](https://github.com/user-attachments/assets/6200049d-d823-4cf1-8e64-9742e17ca173)
 ![AxROM_BACK](https://github.com/user-attachments/assets/7e5127cd-d4ca-498d-9fa7-4b1fb021ec00)
 
 # AxROM (Expanded)
 
-![AxROM_FRONT_EXP](https://github.com/user-attachments/assets/7bd7375f-f122-4e76-8566-33fbf2dd94ea)
+![AxROM_FRONT](https://github.com/user-attachments/assets/4b698f53-d82f-4a35-8885-d43028ed8ecd)
 ![AxROM_BACK](https://github.com/user-attachments/assets/c07d850f-6535-43dc-8be5-08e4e4dc2fa5)
 
 # UxROM
 
-![UxROM_FRONT](https://github.com/user-attachments/assets/a1132668-fb9d-4d1f-9dc8-0199e10ca52d)
+![UxROM_FRONT](https://github.com/user-attachments/assets/14d9bdee-b333-431d-ba52-fe82e51b0a27)
 ![UxROM_BACK](https://github.com/user-attachments/assets/98c5fcc9-1644-490b-b865-3218d0bfd2a7)
 
 # UxROM (Expanded)
 
-![UxROM_FRONT_EXP](https://github.com/user-attachments/assets/98edcc11-aa16-4cba-b541-787f7646d071)
+![UxROM_FRONT](https://github.com/user-attachments/assets/138bf714-4784-411a-834f-026c91ab37bd)
 ![UxROM_BACK](https://github.com/user-attachments/assets/00aa4152-8940-4e30-97b4-6e957a2c55ff)
 
 # GNROM
@@ -42,13 +42,13 @@ This page gives example images for the different kinds of mappers this board sup
 
 # BNROM
 
-![BNROM_FRONT](https://github.com/user-attachments/assets/9f03e0f6-4c7b-4b7b-8ce9-0dedbc6467dd)
+![BNROM_FRONT](https://github.com/user-attachments/assets/60af07d6-c789-4bcc-947e-19803ca484f0)
 ![BNROM_BACK](https://github.com/user-attachments/assets/13f52179-9829-49c3-92bd-68422afcd24a)
 
 # BNROM (Expanded)
 
-![BNROM_FRONT_EXP](https://github.com/user-attachments/assets/136b8532-13f9-40df-96c7-295139bc1b61)
-![BNROM_BACK_EXP](https://github.com/user-attachments/assets/18c2d9c7-6e1b-4033-97d9-197649e5c71f)
+![BNROM_FRONT](https://github.com/user-attachments/assets/aa37c1e5-c28c-463f-aa9c-32f563518f14)
+![BNROM_BACK](https://github.com/user-attachments/assets/18c2d9c7-6e1b-4033-97d9-197649e5c71f)
 
 # Color Dreams
 
