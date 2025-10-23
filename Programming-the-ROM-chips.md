@@ -20,8 +20,15 @@ Choose the size of the PRG and CHR (if you need it) on the drop-down menus that 
 
 <img width="301" height="443" alt="image" src="https://github.com/user-attachments/assets/fc49d179-3226-4b09-8030-574360461b74" />
 
-Then, click "Split" and check the folder your original ROM file was loaded. You should now have separate PRG and CHR .BIN files, unless your board requires CHR RAM. You will also note that the sizes of these files match the size of the ROM chip you are using. The file name will also indicate the ROM chip *and* a multiplier that equals the total .BIN size divided by the ROM component size. Instead of leaving the unused portion of the ROM chips empty if you choose a ROM chip with more space than is required, FamiROM duplicates the ROM and appends it to the end to fill up the entire ROM space with data. The reason for this is, in a very reductive sense, is to make it easier to install in circuit boards by functionally "disabling" upper address pins you don't need.
+Then, click "Split" and check the folder your original ROM file was loaded. You should now have separate PRG and CHR .BIN files, unless your board requires CHR RAM in which case you will have only the PRG file. You will also note that the sizes of these files match the size of the ROM chip you are using (in KB). The file name will also indicate the ROM chip *and* a multiplier that equals the total .BIN size divided by the ROM component size. Instead of leaving the unused portion of the ROM chips empty if you choose a ROM chip with more space than is required, FamiROM duplicates the ROM and appends it to the end to fill up the entire ROM space with data. The reason for this is, in a very reductive sense, is to make it easier to install in circuit boards by functionally "disabling" upper address pins you don't need.
 
 In my example, the PRG and CHR sizes were 128KB each. To fit into the 39SF040, a 512KB chip, each component had to be duplicated 4x to fill up the entire contents of the chip, hence the "x4" in the file names.
 
 <img width="657" height="107" alt="image" src="https://github.com/user-attachments/assets/f3f59775-83e7-4f0e-b194-31a2d31944c7" />
+
+# Program the ROM Chips
+
+Now, using the T48, you can very easily just put the chips in the programmer, load up the file, select your chosen ROM chip from the "Select IC" menu, and program your PRG and CHR chips. If you have both PRG and CHR, be sure to label or otherwise make note of which is which.
+
+![T48](https://github.com/user-attachments/assets/12eee0a4-cb72-4382-a23a-b76ad1cfdfd1)
+
