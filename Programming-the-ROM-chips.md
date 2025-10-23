@@ -1,4 +1,4 @@
-The main program I recommend using for preparing ROM files for NES games is <a href="https://www.angelfire.com/retro/kingmercury/">**FamiROM**</a>, an amazing program made by FrankWDoom. I am also using a T48 programmer to load the files onto the chips. The rest of this page will require this software and hardware. This isn't the only way to do this, but it is the way I do it.
+The main program I recommend using for preparing ROM files for NES games is <a href="https://www.angelfire.com/retro/kingmercury/">**FamiROM**</a>, an amazing program made by FrankWDoom. I am also using a T48 programmer to load the files onto the chips. The rest of this page will require this software and hardware. This isn't the only way to program your chips, but it is the way I do it and in my opinion the easiest.
 
 Furthermore, for this page, I will be using Spiritual Warfare as an example ROM. This is an unlicensed game, but still a perfectly acceptable example.
 
