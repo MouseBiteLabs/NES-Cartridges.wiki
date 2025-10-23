@@ -30,6 +30,6 @@ In my example, the PRG and CHR sizes were 128KB each. To fit into the 39SF040, a
 
 # Program the ROM Chips
 
-Now, using the T48, you can very easily just put the chips in the programmer, load up the file, select your chosen ROM chip from the "Select IC" menu, and program your PRG .BIN to your PRG chip and CHR .BIN to your CHR chip (again, only if your board does not utilize CHR RAM instead). If you have both PRG and CHR, be sure to label or otherwise make note of which is which.
+Now, using the T48, you can very easily just put the chips in the programmer, load up the file, select your chosen ROM chip from the "Select IC" menu, and program your PRG .BIN to your PRG chip and CHR .BIN to your CHR chip (again, only if your board does not utilize CHR RAM instead) by clicking Device > Program. If you have both PRG and CHR, be sure to label or otherwise make note of which is which.
 
 ![T48](https://github.com/user-attachments/assets/12eee0a4-cb72-4382-a23a-b76ad1cfdfd1)
