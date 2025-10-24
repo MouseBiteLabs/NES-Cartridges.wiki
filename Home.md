@@ -1,1 +1,1 @@
-Welcome to the NES-Cartridges wiki!
+This is a supplement to the instructions found in the repositories of the various versions of the NES cartridge PCBs. I will update these pages with new information that I think may be helpful to people attempting to make their own cartridges.
